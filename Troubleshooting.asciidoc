@@ -14,10 +14,10 @@ If you see a screen like the one picture above, it mean foneOS could not load it
 === I get a compilation error when I try to build a non-simulator build! ===
 Make sure you have configured your devices correctly in `HardwareManager.cpp`. The `HardwareManager::Init()` function is what foneOS uses to determine the hardware of your device. If it is configured incorrectly, you may get compile errors or weird behavior. Note that you might have to write a driver if your hardware is not already supported by foneOS.
 
-=== I've built on a real device, but the carrier is listed as "Fake Carrier"! ===
+=== I built foneOS on a real device, but the carrier is listed as "Fake Carrier"! ===
 Please see the above error. ("I get a compilation error when I try to build a non-simulator build!")
 
-=== When I try to compile, I get an "Unknown (display/touch input/modem)" error! ===
+=== When I try to compile, I get an "Unknown <hardware>" error! ===
 Please see the above error. ("I get a compilation error when I try to build a non-simulator build!")
 
 If you have an error not on this list, please https://github.com/thatoddmailbox/foneOS/issues/new[make a new issue].
