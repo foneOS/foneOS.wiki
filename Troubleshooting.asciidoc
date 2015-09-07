@@ -1,8 +1,9 @@
-=
 :toc:
 :toc-placement: preamble
 
 This document contains information on common errors encountered when setting up foneOS.
+
+toc::[]
 
 === I see a zig-zag pattern of 4 red squares! ===
 
