@@ -1,7 +1,5 @@
-= Troubleshooting
-
 :toc:
-:toc-placement: preamble
+:toc-placement!:
 
 This document contains information on common errors encountered when setting up foneOS.
 
