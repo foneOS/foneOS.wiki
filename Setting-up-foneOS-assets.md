@@ -1,0 +1,1 @@
+Please see [this page](https://github.com/thatoddmailbox/foneOS-assets/wiki/Setting-up-foneOS-assets).
