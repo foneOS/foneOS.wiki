@@ -1,6 +1,7 @@
 This document contains information on common errors encountered when setting up foneOS.
 
-### I see a zig-zag pattern of 4 red squares!
+=== I see a zig-zag pattern of 4 red squares! ===
+
 ![Zigzag pattern](https://cloud.githubusercontent.com/assets/1904587/9723358/7d26164a-558d-11e5-9df5-6fb575429111.png)
 
 If you see a screen like the one picture above, it mean foneOS could not load its assets. Make sure you've [[set them up correctly|Setting up foneOS assets]]. foneOS requires these files to function. If you are sure that everything is in the right place, you should check to make sure the Lato font files are not corrupted. If you are sure there is no corruption, there may be an issue with the FreeType library on your device.
