@@ -1,3 +1,8 @@
+### Systems
+foneOS was originally developed for Intel Edison, but, with the right compiler, should run on most things (C++11 support is required). If you're using actual hardware (anything but the SDL simulator) you will probably want to use something supported by the [MRAA library](http://iotdk.intel.com/docs/master/mraa/index.html) (see that link, scroll down to "Supported hardware"). 
+
+Note that foneOS hasn't (yet) been tested on any platforms apart from the Edison, Windows, Ubuntu, and Mac OS X.
+
 ### Displays
 | Name | Manufacturer | On computer | On device | Part of core? | Breakout used
 |---|---|---|---|---|---|
